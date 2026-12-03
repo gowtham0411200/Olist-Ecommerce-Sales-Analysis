@@ -69,4 +69,13 @@ https://github.com/gowtham0411200/Olist-Ecommerce-Sales-Analysis
 Gowtham Arasu
 
 Aspiring Data Analyst | Power BI | Python | SQL
+## Dashboard Preview
 
+### 1. Sales & Order Overview
+![Sales Overview](Screenshots/Sales_Overview.png)
+
+### 2. Customer & Reviews
+![Customer Reviews](Screenshots/Customer_Reviews.png)
+
+### 3. Delivery Performance
+![Delivery Performance](Screenshots/Delivery_Performance.png)
